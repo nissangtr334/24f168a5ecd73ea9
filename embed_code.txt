@@ -1,0 +1,10 @@
+Video URL:
+https://nissangtr334.github.io/player/?list=https://raw.githubusercontent.com/nissangtr334/24f168a5ecd73ea9/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nissangtr334.github.io/player/?list=https://raw.githubusercontent.com/nissangtr334/24f168a5ecd73ea9/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English Signs): https://user-images.dizzyhost.tech/subtitles/1dbd417c9138c59617c4c97d681c2f3f.ass
+  - eng (English Dubtitle): https://user-images.dizzyhost.tech/subtitles/361aebf8ed241af1c1b3af5326cf038b.ass
+  - eng (English): https://user-images.dizzyhost.tech/subtitles/d4e1d15510f28ca5a145d1e13b07a0cc.ass
